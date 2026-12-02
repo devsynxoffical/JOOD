@@ -107,16 +107,26 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
               <Logo
                 className={`h-12 md:h-14 w-auto transition-colors duration-500 ${solid ? 'text-white' : 'text-[#0B2D5B]'}`}
               />
+              <span
+                aria-hidden="true"
+                className={`ms-3 md:ms-4 lg:ms-3 xl:ms-4 ps-3 md:ps-4 lg:ps-3 xl:ps-4 border-s-2 font-sans font-semibold uppercase leading-[1.25] tracking-[0.18em] text-[10px] md:text-[12px] lg:text-[10px] lg:tracking-[0.12em] xl:text-[12px] xl:tracking-[0.18em] transition-colors duration-500 ${
+                  solid ? 'border-white/40 text-white' : 'border-[#0B2D5B]/30 text-[#0B2D5B]'
+                }`}
+              >
+                Building
+                <br />
+                Contracting
+              </span>
             </Link>
           </div>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center justify-center gap-7 font-medium flex-[2]">
+          <nav className="hidden lg:flex items-center justify-center gap-5 xl:gap-7 font-medium flex-[2]">
             {links.map((link) => (
               <Link
                 key={link.label}
                 to={link.to}
-                className={`nav-link whitespace-nowrap text-[13px] xl:text-sm uppercase tracking-[0.18em] font-medium transition-colors duration-300 ${isActive(link.to)
+                className={`nav-link whitespace-nowrap text-[13px] xl:text-sm uppercase tracking-[0.14em] xl:tracking-[0.18em] font-medium transition-colors duration-300 ${isActive(link.to)
                   ? `${solid ? 'text-white border-b border-white' : 'text-[#0B2D5B] border-b border-[#0B2D5B]'} pb-1 font-semibold`
                   : navLinkClass
                   }`}
@@ -124,7 +134,7 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
                 {link.label}
               </Link>
             ))}
-            <LanguageMenu className={`nav-link whitespace-nowrap text-[13px] xl:text-sm uppercase tracking-[0.18em] font-medium transition-colors duration-300 ${navLinkClass}`} />
+            <LanguageMenu className={`nav-link whitespace-nowrap text-[13px] xl:text-sm uppercase tracking-[0.14em] xl:tracking-[0.18em] font-medium transition-colors duration-300 ${navLinkClass}`} />
           </nav>
 
           <div className="flex-1 flex items-center justify-end gap-2 md:gap-3">
