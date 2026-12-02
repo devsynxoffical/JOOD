@@ -172,6 +172,9 @@ const PATHS = {
   tiktok: (
     <path d="M19.6 6.8a4.8 4.8 0 0 1-3.8-4.3V2h-3.4v13.7a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.4a6.3 6.3 0 1 0 5.4 6.3V8.7a8.2 8.2 0 0 0 4.8 1.5V6.8h-1z" />
   ),
+  youtube: (
+    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z" />
+  ),
   linkedin: (
     <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6v5.8h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7v5.2h-4z" />
   ),
@@ -185,7 +188,7 @@ const PATHS = {
 };
 
 export default function Icon({ name, size = 24, strokeWidth = 2, className = '', filled = false }) {
-  const isWhatsapp = name === 'whatsapp' || name === 'tiktok' || name === 'linkedin';
+  const isWhatsapp = name === 'whatsapp' || name === 'tiktok' || name === 'linkedin' || name === 'youtube';
   return (
     <svg
       width={size}

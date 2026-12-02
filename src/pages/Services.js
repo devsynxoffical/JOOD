@@ -61,21 +61,21 @@ const pillars = [
 
 /* ---------- Showcase ---------- */
 const showcase = [
-  { image: '/images/projects/villa-saif/01.webp', title: 'Villa Saif', tag: 'Residential' },
-  { image: '/images/projects/shed-shady/01.webp', title: 'Shed Shady', tag: 'Commercial' },
+  { image: '/images/projects/residential-villa-pool/01.webp', title: 'Private Villa with Pool', tag: 'Residential' },
+  { image: '/images/projects/commercial-industrial-facility/01.webp', title: 'Industrial Facility & Offices', tag: 'Commercial' },
   { image: `${J}labour-camp.webp`, title: 'Labour Camp', tag: 'Commercial' },
-  { image: '/images/projects/villa-harmodi/01.webp', title: 'Villa Harmodi', tag: 'Residential' },
+  { image: '/images/projects/residential-two-storey-villa/01.webp', title: 'Two-Storey Family Villa', tag: 'Residential' },
   { image: `${J}labour-camp-courtyard.webp`, title: 'Labour Accommodation', tag: 'Commercial' },
-  { image: '/images/projects/villa-complex/01.webp', title: 'Villa Complex', tag: 'Residential' },
-  { image: '/images/projects/shed-ideal/01.webp', title: 'Shed Ideal', tag: 'Commercial' },
+  { image: '/images/projects/residential-villa-community/01.webp', title: 'Villa Community', tag: 'Residential' },
+  { image: '/images/projects/commercial-industrial-shed/01.webp', title: 'Industrial Shed', tag: 'Commercial' },
 ];
 
 /* ---------- Journey ---------- */
 const journey = [
   { title: 'Concept & Planning', image: `${J}design-planning.webp`, desc: 'Brief, site study, budget and programme agreed with you.' },
-  { title: 'Drawings & Approvals', image: '/images/projects/shed-shady/06.webp', desc: 'Architectural, structural and MEP drawings, plus authority approvals.' },
-  { title: 'Construction', image: '/images/projects/shed-shady/05.webp', desc: 'Foundations, structure and MEP, built to a clear schedule.' },
-  { title: 'Finishing & Handover', image: '/images/projects/sham-07-amal-ghareeb/01.webp', desc: 'Finishes, testing, snagging and a smooth handover of your keys.' },
+  { title: 'Drawings & Approvals', image: '/images/projects/commercial-industrial-facility/06.webp', desc: 'Architectural, structural and MEP drawings, plus authority approvals.' },
+  { title: 'Construction', image: '/images/projects/commercial-industrial-facility/05.webp', desc: 'Foundations, structure and MEP, built to a clear schedule.' },
+  { title: 'Finishing & Handover', image: '/images/projects/residential-modern-villa/01.webp', desc: 'Finishes, testing, snagging and a smooth handover of your keys.' },
 ];
 
 function JourneySlider() {

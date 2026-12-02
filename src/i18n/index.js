@@ -10,6 +10,7 @@ const norm = (s) => s.replace(/\s+/g, ' ').trim();
 const PATTERNS = [
   [/^View project (\d+)$/, 'عرض المشروع $1'],
   [/^Project (\d+)$/, 'المشروع $1'],
+  [/^(.+) video$/, (m, t) => `فيديو ${ar[t] || t}`],
   [/^AED (\d+)\/m2$/, '$1 درهماً/م²'],
   // keep phone numbers left-to-right inside right-to-left text
   [/^(\+\d[\d ]{6,})$/, '\u2066$1\u2069'],

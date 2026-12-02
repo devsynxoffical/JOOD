@@ -134,7 +134,7 @@ export default function ContactPage() {
         items={[
           { text: "We Reply Within 24 Hours" },
           { text: "Free Consultation" },
-          { text: "Call +971 58 929 9581" },
+          { text: "Call +971 56 666 4982" },
           { text: "info@joodbuildingcontracting.ae" },
         ]}
       />
@@ -243,11 +243,11 @@ export default function ContactPage() {
       {/* ================= CTA ================= */}
       <SectionFlip>
         <CTA
-          image="/images/projects/shed-shady/01.webp"
+          image="/images/projects/commercial-industrial-facility/01.webp"
           kicker="Prefer to Talk?"
           title="We're One Call Away"
           subtitle="Speak directly with a specialist for a free, no-obligation consultation."
-          primaryLabel="Call +971 58 929 9581"
+          primaryLabel="Call +971 56 666 4982"
           onPrimary={() => {
             window.location.href = `tel:${contactInfo.phoneRaw}`;
           }}

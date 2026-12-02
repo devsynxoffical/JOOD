@@ -124,7 +124,7 @@ export default function PortfolioPage() {
                   <div key={project.slug}>
                     <div className="flex items-end justify-between gap-4 border-b border-[#CBD5E1] pb-4 mb-6">
                       <h3 className="font-serif text-2xl md:text-3xl font-semibold text-[#0B2D5B]">
-                        <span translate="no" className="notranslate">{project.title}</span>
+                        {project.title}
                       </h3>
                       <span className="shrink-0 text-[10px] uppercase tracking-[0.25em] font-bold text-[#3E6FB5]">{project.category}</span>
                     </div>
@@ -176,10 +176,10 @@ export default function PortfolioPage() {
       {/* ================= CTA ================= */}
       <SectionFlip>
         <CTA
-          image="/images/projects/villa-saif/01.webp"
+          image="/images/projects/residential-villa-pool/01.webp"
           kicker="Residential • Commercial"
           title="Ready to Start Your Project?"
-          subtitle="For residential and commercial projects, call +971 58 929 9581 or email info@joodbuildingcontracting.ae today."
+          subtitle="For residential and commercial projects, call +971 56 666 4982 or email info@joodbuildingcontracting.ae today."
           primaryLabel="Book a Free Consultation"
           onPrimary={() => setShowContact(true)}
         />
@@ -201,7 +201,7 @@ export default function PortfolioPage() {
           footer={(photo) => (
             <div className="flex items-center justify-between gap-4">
               <h3 className="font-serif text-xl md:text-2xl text-white font-light tracking-tight">
-                <span translate="no" className="notranslate">{photo.title}</span>
+                {photo.title}
               </h3>
               <span className="text-[10px] uppercase tracking-widest text-[#A9C1E3] font-semibold">{photo.category}</span>
             </div>

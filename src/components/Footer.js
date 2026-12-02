@@ -23,7 +23,9 @@ const socials = [
   { label: 'TikTok', href: 'https://www.tiktok.com/@jood.building.con', icon: 'tiktok' },
   // TODO: replace with Jood's LinkedIn page URL when provided
   { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
-];
+  // Add the YouTube channel link here to show the icon
+  { label: 'YouTube', href: '', icon: 'youtube' },
+].filter((x) => x.href);
 
 export default function Footer({ onContactClick }) {
   const contactBtnClass =
@@ -44,8 +46,8 @@ export default function Footer({ onContactClick }) {
               info@joodbuildingcontracting.ae
             </a>
             <div className="mt-3">
-              <a href="tel:+971589299581" className="text-white/80 hover:text-white text-lg tracking-wide">
-                +971 58 929 9581
+              <a href="tel:+971566664982" className="text-white/80 hover:text-white text-lg tracking-wide">
+                +971 56 666 4982
               </a>
             </div>
           </div>

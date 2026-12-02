@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 
 const spaceSlides = [
   {
-    image: '/images/projects/villa-harmodi/01.webp',
+    image: '/images/projects/residential-two-storey-villa/01.webp',
     tag: 'Residential',
     title: 'Villas Built with Care',
   },
@@ -12,7 +12,7 @@ const spaceSlides = [
     title: 'Labour Camps & Accommodation',
   },
   {
-    image: '/images/projects/shed-ideal/01.webp',
+    image: '/images/projects/commercial-industrial-shed/01.webp',
     tag: 'Commercial',
     title: 'Industrial Sheds',
   },

@@ -30,7 +30,7 @@ function ProjectCard({ item, onClick, delay = 0 }) {
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           onError={(e) => {
             // Fallback to a known-good image if this one fails to load
-            e.target.src = '/images/projects/villa-saif/01.webp';
+            e.target.src = '/images/projects/residential-villa-pool/01.webp';
           }}
         />
 
@@ -151,7 +151,7 @@ export default function MasterySection({ onContactClick }) {
               <div>
                 <span className="text-[10px] uppercase tracking-widest text-[#A9C1E3] font-semibold">{photo.category}</span>
                 <h3 className="font-serif text-2xl text-white font-light mt-1 tracking-tight">
-                  <span translate="no" className="notranslate">{photo.title}</span>
+                  {photo.title}
                 </h3>
               </div>
               <button

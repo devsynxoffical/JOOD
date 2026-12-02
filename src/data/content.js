@@ -35,8 +35,8 @@ export const navLinks = [
 ];
 
 export const contactInfo = {
-  phone: "+971 58 929 9581",
-  phoneRaw: "971589299581",
+  phone: "+971 56 666 4982",
+  phoneRaw: "971566664982",
   whatsappRaw: "971566664982",
   email: "info@joodbuildingcontracting.ae",
   website: "www.joodbuildingcontracting.ae",

@@ -124,7 +124,7 @@ export default function AboutPage() {
                   <div className="absolute -bottom-8 -right-6 w-52 h-52 rounded-2xl border-2 border-[#3E6FB5]/40 -z-10" />
                   <div className="img-zoom rounded-3xl shadow-xl overflow-hidden border border-[#3E6FB5]/30">
                     <SmartImage
-                      src="/images/projects/villa-complex/02.webp"
+                      src="/images/projects/residential-villa-community/02.webp"
                       alt="Jood Building Contracting engineers on site"
                       className="w-full h-[420px] md:h-[520px] object-cover"
                     />
@@ -232,7 +232,7 @@ export default function AboutPage() {
       {/* ================= CTA ================= */}
       <SectionFlip>
         <CTA
-          image="/images/projects/villa-harmodi/01.webp"
+          image="/images/projects/residential-two-storey-villa/01.webp"
           kicker="Join Our Clients"
           title="Let's Build Your Next Project Together"
           subtitle="From planning to construction and handover — experience the Jood Building Contracting difference."
