@@ -21,11 +21,9 @@ const socials = [
   { label: 'WhatsApp', href: 'https://wa.me/971566664982', icon: 'whatsapp' },
   { label: 'Instagram', href: 'https://www.instagram.com/joodcontractinguae', icon: 'instagram' },
   { label: 'TikTok', href: 'https://www.tiktok.com/@jood.building.con', icon: 'tiktok' },
-  // TODO: replace with Jood's LinkedIn page URL when provided
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
-  // Add the YouTube channel link here to show the icon
-  { label: 'YouTube', href: '', icon: 'youtube' },
-].filter((x) => x.href);
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jood-building-contracting-2a4788456', icon: 'linkedin' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@JoodContracting', icon: 'youtube' },
+];
 
 export default function Footer({ onContactClick }) {
   const contactBtnClass =
@@ -45,11 +43,17 @@ export default function Footer({ onContactClick }) {
             >
               info@joodbuildingcontracting.ae
             </a>
-            <div className="mt-3">
+            <div className="mt-3 flex flex-col sm:flex-row sm:flex-wrap gap-x-8 gap-y-2">
               <a href="tel:+971566664982" className="text-white/80 hover:text-white text-lg tracking-wide">
-                +971 56 666 4982
+                <span dir="ltr">+971 56 666 4982</span>
+              </a>
+              <a href="tel:+971564455669" className="text-white/80 hover:text-white text-lg tracking-wide">
+                <span className="text-white/55 text-base">Eng. Mohammed:</span> <span dir="ltr">+971 56 445 5669</span>
               </a>
             </div>
+            <p className="mt-3 text-white/60 text-base">
+              Office Hours: <span className="text-white/85">Saturday – Thursday, 09:00 – 20:00</span>
+            </p>
           </div>
           <div className="flex flex-col lg:items-end justify-end gap-8">
             {onContactClick ? (

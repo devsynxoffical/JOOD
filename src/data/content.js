@@ -40,5 +40,8 @@ export const contactInfo = {
   whatsappRaw: "971566664982",
   email: "info@joodbuildingcontracting.ae",
   website: "www.joodbuildingcontracting.ae",
-  hours: "Mon – Sat · 9am – 5pm",
+  hours: "Saturday – Thursday · 09:00 – 20:00",
+  phone2: "+971 56 445 5669",
+  phone2Raw: "971564455669",
+  phone2Name: "Eng. Mohammed",
 };

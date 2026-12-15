@@ -16,6 +16,7 @@ import { navLinks, contactInfo } from '../data/content';
 
 const contactChannels = [
   { icon: 'phone', title: 'Call Us', desc: contactInfo.phone, href: `tel:${contactInfo.phoneRaw}` },
+  { icon: 'phone', title: 'Eng. Mohammed', desc: contactInfo.phone2, href: `tel:${contactInfo.phone2Raw}` },
   { icon: 'whatsapp', title: 'WhatsApp', desc: '+971 56 666 4982', href: `https://wa.me/${contactInfo.whatsappRaw}` },
   { icon: 'mail', title: 'Email Us', desc: contactInfo.email, href: `mailto:${contactInfo.email}` },
   { icon: 'globe', title: 'Website', desc: contactInfo.website, href: null },
@@ -102,6 +103,16 @@ export default function ContactPage() {
                   </div>
                 </a>
 
+                <a href={`tel:${contactInfo.phone2Raw}`} className="flex items-start gap-5 group/item">
+                  <div className="w-10 h-10 rounded-full border border-[#3E6FB5]/40 flex items-center justify-center text-[#3E6FB5] bg-[#F8FAFC] group-hover/item:bg-[#3E6FB5] group-hover/item:text-white transition-all shadow-sm">
+                    <Icon name="phone" size={16} />
+                  </div>
+                  <div>
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-[#0B2D5B]/50 mb-1 font-semibold">Eng. Mohammed</p>
+                    <p className="text-sm font-semibold text-[#0B2D5B] group-hover/item:text-[#3E6FB5] transition-colors">{contactInfo.phone2}</p>
+                  </div>
+                </a>
+
                 <a href={`mailto:${contactInfo.email}`} className="flex items-start gap-5 group/item">
                   <div className="w-10 h-10 rounded-full border border-[#3E6FB5]/40 flex items-center justify-center text-[#3E6FB5] bg-[#F8FAFC] group-hover/item:bg-[#3E6FB5] group-hover/item:text-white transition-all shadow-sm">
                     <Icon name="mail" size={16} />
@@ -118,7 +129,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#0B2D5B]/50 mb-1 font-semibold">Hours</p>
-                    <p className="text-sm font-semibold text-[#0B2D5B] group-hover/item:text-[#3E6FB5] transition-colors">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                    <p className="text-sm font-semibold text-[#0B2D5B] group-hover/item:text-[#3E6FB5] transition-colors">{contactInfo.hours}</p>
                   </div>
                 </div>
               </div>
