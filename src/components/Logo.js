@@ -1,11 +1,11 @@
 /**
  * JOOD Building Contracting logo (full-colour artwork, transparent background).
- * Designed for light backgrounds: on dark areas place it on a white panel.
+ * onDark uses the white-and-gold version made for navy backgrounds.
  */
-export default function Logo({ className = '', title = 'Jood Building Contracting' }) {
+export default function Logo({ className = '', title = 'Jood Building Contracting', onDark = false }) {
   return (
     <img
-      src="/images/jood-logo-full.webp"
+      src={onDark ? '/images/jood-logo-on-dark.webp' : '/images/jood-logo-full.webp'}
       alt={title}
       width="584"
       height="600"

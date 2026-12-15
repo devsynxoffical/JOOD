@@ -35,12 +35,7 @@ export default function Footer({ onContactClick }) {
         {/* Top: inquiry + contact */}
         <div className="grid lg:grid-cols-2 gap-10 pb-14 border-b border-white/15">
           <div>
-            <div className="relative inline-flex mb-10">
-              <span aria-hidden="true" className="absolute -inset-[3px] rounded-[30px] bg-gradient-to-br from-[#E3C27A] via-[#B8862B] to-[#9A6F1E] opacity-90" />
-              <div className="relative bg-white rounded-[28px] px-7 py-6 md:px-9 md:py-7 shadow-[0_20px_50px_rgba(0,0,0,0.35)]">
-                <Logo className="h-40 md:h-48 w-auto" />
-              </div>
-            </div>
+            <Logo onDark className="h-28 md:h-32 w-auto mb-8" />
             <p className="text-white/60 text-base mb-2">For project inquiries, please contact us at</p>
             <a
               href="mailto:info@joodbuildingcontracting.ae"
