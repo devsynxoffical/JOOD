@@ -6,22 +6,22 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#0B2D5B', // Espresso Brown
-        secondary: '#3E6FB5', // Brushed Gold
+        primary: '#0B1F3A', // Espresso Brown
+        secondary: '#B8862B', // Brushed Gold
         accent: '#CBD5E1', // Sand Beige
-        background: '#0B2D5B',
-        dark: '#0B2D5B',
+        background: '#0B1F3A',
+        dark: '#0B1F3A',
         espresso: {
-          DEFAULT: '#0B2D5B',
-          dark: '#071F40',
-          medium: '#12396E',
-          light: '#1A4580',
-          card: '#12396E',
+          DEFAULT: '#0B1F3A',
+          dark: '#07162B',
+          medium: '#142B4D',
+          light: '#1A3358',
+          card: '#142B4D',
         },
         cocoa: {
-          DEFAULT: '#12396E',
-          dark: '#0B2D5B',
-          light: '#1A4580',
+          DEFAULT: '#142B4D',
+          dark: '#0B1F3A',
+          light: '#1A3358',
         },
         taupe: {
           DEFAULT: '#64748B',
@@ -29,15 +29,15 @@ module.exports = {
           dark: '#475569',
         },
         bronze: {
-          DEFAULT: '#2F5E9E',
-          light: '#6B93CC',
+          DEFAULT: '#9A6F1E',
+          light: '#D4A852',
           dark: '#1E4C8C',
         },
         gold: {
-          DEFAULT: '#3E6FB5',
-          light: '#A9C1E3',
+          DEFAULT: '#B8862B',
+          light: '#E3C27A',
           bright: '#CBD5E1',
-          dark: '#2F5E9E',
+          dark: '#9A6F1E',
           muted: '#64748B',
         },
         sand: {
@@ -51,11 +51,11 @@ module.exports = {
           light: '#3A3A3A',
         },
         forest: {
-          DEFAULT: '#0B2D5B',
-          dark: '#071F40',
-          medium: '#12396E',
-          light: '#1A4580',
-          card: '#12396E',
+          DEFAULT: '#0B1F3A',
+          dark: '#07162B',
+          medium: '#142B4D',
+          light: '#1A3358',
+          card: '#142B4D',
         },
         cream: {
           DEFAULT: '#CBD5E1',
@@ -70,15 +70,15 @@ module.exports = {
         serif: ['"Montserrat"', 'sans-serif'],
       },
       boxShadow: {
-        soft: '0 20px 60px -15px rgba(11, 45, 91, 0.12)',
-        gold: '0 10px 40px -10px rgba(62, 111, 181, 0.4)',
-        deep: '0 30px 80px -20px rgba(7, 31, 64, 0.6)',
+        soft: '0 20px 60px -15px rgba(11, 31, 58, 0.12)',
+        gold: '0 10px 40px -10px rgba(184, 134, 43, 0.4)',
+        deep: '0 30px 80px -20px rgba(7, 22, 43, 0.6)',
         card: '0 12px 32px rgba(0, 0, 0, 0.25)',
       },
       backgroundImage: {
-        'gold-gradient': 'linear-gradient(135deg, #A9C1E3 0%, #3E6FB5 50%, #2F5E9E 100%)',
-        'forest-gradient': 'linear-gradient(180deg, #0B2D5B 0%, #071F40 100%)',
-        'espresso-gradient': 'linear-gradient(180deg, #12396E 0%, #0B2D5B 100%)',
+        'gold-gradient': 'linear-gradient(135deg, #E3C27A 0%, #B8862B 50%, #9A6F1E 100%)',
+        'forest-gradient': 'linear-gradient(180deg, #0B1F3A 0%, #07162B 100%)',
+        'espresso-gradient': 'linear-gradient(180deg, #142B4D 0%, #0B1F3A 100%)',
         'cream-gradient': 'linear-gradient(180deg, #F1F5F9 0%, #CBD5E1 100%)',
       },
       keyframes: {

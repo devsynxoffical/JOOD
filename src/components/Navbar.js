@@ -29,18 +29,18 @@ function LanguageMenu({ className = '', mobile = false, onSelect }) {
       </button>
       {open && (
         <div className={`${mobile ? 'mt-2' : 'absolute right-0 top-full pt-3'} min-w-[160px] z-[95]`}>
-          <ul role="listbox" className="bg-white rounded-xl border border-[#3E6FB5]/20 shadow-xl overflow-hidden">
+          <ul role="listbox" className="bg-white rounded-xl border border-[#B8862B]/20 shadow-xl overflow-hidden">
             {LANGUAGES.map((l) => (
               <li key={l.code}>
                 <button
                   type="button"
                   disabled={l.soon}
                   onClick={() => { setLang(l.code); setOpen(false); setLanguage(l.code); onSelect && onSelect(l.code); }}
-                  className={`w-full flex items-center justify-between gap-3 px-4 py-2.5 text-sm tracking-wider normal-case text-left transition-colors ${lang === l.code ? 'text-[#0B2D5B] font-semibold bg-[#F1F5F9]' : 'text-[#0B2D5B]/80 hover:bg-[#F1F5F9]'} ${l.soon ? 'opacity-50 cursor-not-allowed' : ''}`}
+                  className={`w-full flex items-center justify-between gap-3 px-4 py-2.5 text-sm tracking-wider normal-case text-left transition-colors ${lang === l.code ? 'text-[#0B1F3A] font-semibold bg-[#F1F5F9]' : 'text-[#0B1F3A]/80 hover:bg-[#F1F5F9]'} ${l.soon ? 'opacity-50 cursor-not-allowed' : ''}`}
                 >
                   <span>{l.label}</span>
                   {l.soon && <span className="text-[9px] uppercase tracking-widest text-[#64748B]">Soon</span>}
-                  {lang === l.code && !l.soon && <span className="text-[#3E6FB5]">✓</span>}
+                  {lang === l.code && !l.soon && <span className="text-[#B8862B]">✓</span>}
                 </button>
               </li>
             ))}
@@ -84,17 +84,17 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
   let hamburgerLineClass = '';
 
   if (solid) {
-    // Scrolled or mobile menu open: navy bar, white logo and text
-    headerBgClass = 'bg-[#0B2D5B]/95 backdrop-blur-xl shadow-[0_10px_30px_rgba(7,31,64,0.25)] py-2.5';
-    navLinkClass = 'text-white/85 hover:text-white';
-    whatsappBtnClass = 'border border-white text-white hover:bg-white hover:text-[#0B2D5B]';
-    hamburgerLineClass = 'bg-white';
+    // Scrolled or mobile menu open: white bar with a gold rule (the full-colour logo needs a light background)
+    headerBgClass = 'bg-white/95 backdrop-blur-xl border-b-2 border-[#B8862B] shadow-[0_10px_30px_rgba(7,22,43,0.12)] py-1.5';
+    navLinkClass = 'text-[#0B1F3A]/85 hover:text-[#B8862B]';
+    whatsappBtnClass = 'border border-[#0B1F3A] text-[#0B1F3A] hover:bg-[#B8862B] hover:border-[#B8862B] hover:text-white';
+    hamburgerLineClass = 'bg-[#0B1F3A]';
   } else {
     // Top of page: light bar, blue logo and text
-    headerBgClass = 'bg-white/90 backdrop-blur-md py-3.5';
-    navLinkClass = 'text-[#0B2D5B]/80 hover:text-[#3E6FB5]';
-    whatsappBtnClass = 'border border-[#0B2D5B] text-[#0B2D5B] hover:bg-[#0B2D5B] hover:text-white';
-    hamburgerLineClass = 'bg-[#0B2D5B]';
+    headerBgClass = 'bg-white/90 backdrop-blur-md py-2';
+    navLinkClass = 'text-[#0B1F3A]/80 hover:text-[#B8862B]';
+    whatsappBtnClass = 'border border-[#0B1F3A] text-[#0B1F3A] hover:bg-[#B8862B] hover:border-[#B8862B] hover:text-white';
+    hamburgerLineClass = 'bg-[#0B1F3A]';
   }
 
   return (
@@ -104,19 +104,7 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
           {/* Logo */}
           <div className="flex-1">
             <Link to="/" className="group inline-flex items-center" aria-label="Jood Building Contracting — Home">
-              <Logo
-                className={`h-12 md:h-14 w-auto transition-colors duration-500 ${solid ? 'text-white' : 'text-[#0B2D5B]'}`}
-              />
-              <span
-                aria-hidden="true"
-                className={`ms-3 md:ms-4 lg:ms-3 xl:ms-4 ps-3 md:ps-4 lg:ps-3 xl:ps-4 border-s-2 font-sans font-semibold uppercase leading-[1.25] tracking-[0.18em] text-[10px] md:text-[12px] lg:text-[10px] lg:tracking-[0.12em] xl:text-[12px] xl:tracking-[0.18em] transition-colors duration-500 ${
-                  solid ? 'border-white/40 text-white' : 'border-[#0B2D5B]/30 text-[#0B2D5B]'
-                }`}
-              >
-                Building
-                <br />
-                Contracting
-              </span>
+              <Logo className={`w-auto transition-all duration-500 ${solid ? 'h-16 md:h-[72px]' : 'h-[72px] md:h-[92px]'}`} />
             </Link>
           </div>
 
@@ -127,7 +115,7 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
                 key={link.label}
                 to={link.to}
                 className={`nav-link whitespace-nowrap text-[13px] xl:text-sm uppercase tracking-[0.14em] xl:tracking-[0.18em] font-medium transition-colors duration-300 ${isActive(link.to)
-                  ? `${solid ? 'text-white border-b border-white' : 'text-[#0B2D5B] border-b border-[#0B2D5B]'} pb-1 font-semibold`
+                  ? 'text-[#0B1F3A] border-b-2 border-[#B8862B] pb-1 font-semibold'
                   : navLinkClass
                   }`}
               >
@@ -166,7 +154,7 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
             {/* Mobile hamburger */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] rounded-full border border-[#3E6FB5]/40 shadow-sm transition-all ${solid ? 'bg-white/10' : 'bg-white'}`}
+              className={`lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] rounded-full border border-[#B8862B]/40 shadow-sm transition-all bg-white`}
               aria-label="Toggle menu"
             >
               <span className={`block w-5 h-[1.5px] transition-all duration-300 ${hamburgerLineClass} ${mobileMenuOpen ? 'rotate-45 translate-y-[6.5px]' : ''}`} />
@@ -182,14 +170,14 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
         className={`fixed inset-0 z-[85] lg:hidden transition-all duration-500 ${mobileMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
           }`}
       >
-        <div className="absolute inset-0 bg-[#0B2D5B]/40 backdrop-blur-md" onClick={() => setMobileMenuOpen(false)} />
+        <div className="absolute inset-0 bg-[#0B1F3A]/40 backdrop-blur-md" onClick={() => setMobileMenuOpen(false)} />
         <div
-          className={`absolute top-0 right-0 h-full w-[85%] max-w-sm bg-white border-l border-[#3E6FB5]/20 shadow-2xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
+          className={`absolute top-0 right-0 h-full w-[85%] max-w-sm bg-white border-l border-[#B8862B]/20 shadow-2xl transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
             }`}
         >
           <div className="p-8 pt-24 flex flex-col h-full">
-            <div className="text-[#3E6FB5] text-sm tracking-[0.4em] uppercase font-semibold mb-8 flex items-center gap-3">
-              <span className="w-8 h-[1px] bg-[#3E6FB5]" />
+            <div className="text-[#B8862B] text-sm tracking-[0.4em] uppercase font-semibold mb-8 flex items-center gap-3">
+              <span className="w-8 h-[1px] bg-[#B8862B]" />
               Navigation
             </div>
             <nav className="flex flex-col space-y-1">
@@ -198,20 +186,20 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
                   key={link.label}
                   to={link.to}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`flex items-center justify-between py-4 border-b border-[#3E6FB5]/10 transition-all duration-300 text-lg uppercase tracking-widest font-medium ${isActive(link.to)
-                    ? 'text-[#3E6FB5] pl-2 font-semibold'
-                    : 'text-[#0B2D5B]/80 hover:text-[#3E6FB5] hover:pl-2'
+                  className={`flex items-center justify-between py-4 border-b border-[#B8862B]/10 transition-all duration-300 text-lg uppercase tracking-widest font-medium ${isActive(link.to)
+                    ? 'text-[#B8862B] pl-2 font-semibold'
+                    : 'text-[#0B1F3A]/80 hover:text-[#B8862B] hover:pl-2'
                     }`}
                   style={{ transitionDelay: `${i * 50}ms` }}
                 >
                   <span>{link.label}</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[#3E6FB5]">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[#B8862B]">
                     <path d="M5 12h14M13 6l6 6-6 6" />
                   </svg>
                 </Link>
               ))}
-              <div className="py-4 border-b border-[#3E6FB5]/10">
-                <LanguageMenu mobile className="text-lg uppercase tracking-widest font-medium text-[#0B2D5B]/80 hover:text-[#3E6FB5]" />
+              <div className="py-4 border-b border-[#B8862B]/10">
+                <LanguageMenu mobile className="text-lg uppercase tracking-widest font-medium text-[#0B1F3A]/80 hover:text-[#B8862B]" />
               </div>
             </nav>
           </div>

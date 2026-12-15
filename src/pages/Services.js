@@ -93,7 +93,7 @@ function JourneySlider() {
   };
 
   return (
-    <div className="relative w-full h-[70vh] min-h-[460px] max-h-[760px] overflow-hidden bg-[#06172F]">
+    <div className="relative w-full h-[70vh] min-h-[460px] max-h-[760px] overflow-hidden bg-[#050F1F]">
       {journey.map((s, i) => (
         <img
           key={s.title}
@@ -108,7 +108,7 @@ function JourneySlider() {
         type="button"
         onClick={() => go(active - 1)}
         aria-label="Previous step"
-        className="absolute left-4 md:left-10 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/35 backdrop-blur text-white flex items-center justify-center hover:bg-[#3E6FB5] transition-colors"
+        className="absolute left-4 md:left-10 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/35 backdrop-blur text-white flex items-center justify-center hover:bg-[#B8862B] transition-colors"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M15 18l-6-6 6-6" /></svg>
       </button>
@@ -116,7 +116,7 @@ function JourneySlider() {
         type="button"
         onClick={() => go(active + 1)}
         aria-label="Next step"
-        className="absolute right-4 md:right-10 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/35 backdrop-blur text-white flex items-center justify-center hover:bg-[#3E6FB5] transition-colors"
+        className="absolute right-4 md:right-10 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/35 backdrop-blur text-white flex items-center justify-center hover:bg-[#B8862B] transition-colors"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M9 18l6-6-6-6" /></svg>
       </button>
@@ -149,17 +149,17 @@ export default function ServicesPage() {
   const [showContact, setShowContact] = useState(false);
 
   return (
-    <div className="font-sans overflow-x-hidden bg-white text-[#0B2D5B]">
+    <div className="font-sans overflow-x-hidden bg-white text-[#0B1F3A]">
       <Navbar links={navLinks} onContactClick={() => setShowContact(true)} isDarkHero={true} />
 
       {/* ================= HERO ================= */}
-      <section className="relative h-[88vh] min-h-[600px] overflow-hidden bg-[#06172F]">
+      <section className="relative h-[88vh] min-h-[600px] overflow-hidden bg-[#050F1F]">
         <img
           src="/images/jood/hero-design-build.webp"
           alt=""
           className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-[#071F40]/50" />
+        <div className="absolute inset-0 bg-[#07162B]/50" />
         <div className="relative z-10 h-full flex flex-col items-center justify-center px-6 pt-20 text-center">
           <div className="flex items-center justify-center gap-3 mb-6">
             <span className="w-8 h-px bg-[#CBD5E1]" />
@@ -180,13 +180,13 @@ export default function ServicesPage() {
       {/* ================= CONSTRUCTION SERVICES ================= */}
       <section className="pt-10 md:pt-14 pb-20 md:pb-28">
         <div className="max-w-7xl mx-auto px-5 md:px-8">
-          <h2 className="font-serif text-3xl md:text-5xl font-bold text-[#0B2D5B] text-center mb-12">Construction Services</h2>
+          <h2 className="font-serif text-3xl md:text-5xl font-bold text-[#0B1F3A] text-center mb-12">Construction Services</h2>
           <div className="grid md:grid-cols-3">
             {pillars.map((p, i) => (
               <Reveal key={p.title} delay={i * 120}>
                 <div className={`h-full px-0 md:px-8 py-8 md:py-0 ${i > 0 ? 'border-t md:border-t-0 md:border-l border-[#CBD5E1]' : ''} ${i === 0 ? 'md:pl-0' : ''}`}>
-                  <div className="text-[#3E6FB5] mb-7">{p.icon}</div>
-                  <h3 className="font-serif text-xl md:text-2xl font-bold text-[#0B2D5B] leading-snug mb-5">{p.title}</h3>
+                  <div className="text-[#B8862B] mb-7">{p.icon}</div>
+                  <h3 className="font-serif text-xl md:text-2xl font-bold text-[#0B1F3A] leading-snug mb-5">{p.title}</h3>
                   <p className="text-sm text-[#64748B] leading-relaxed">{p.desc}</p>
                 </div>
               </Reveal>
@@ -198,12 +198,12 @@ export default function ServicesPage() {
       {/* ================= SHOWCASE ================= */}
       <section className="pb-20 md:pb-28">
         <div className="max-w-7xl mx-auto px-5 md:px-8 flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
-          <h2 className="font-serif text-3xl md:text-5xl font-light text-[#0B2D5B] leading-tight">
+          <h2 className="font-serif text-3xl md:text-5xl font-light text-[#0B1F3A] leading-tight">
             Showcasing Our Work:<br />Behind Every Build
           </h2>
           <div>
             <div className="text-[#64748B] mb-2">Follow our work</div>
-            <a href="https://www.instagram.com/joodcontractinguae" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-[#0B2D5B] hover:text-[#3E6FB5] transition-colors">
+            <a href="https://www.instagram.com/joodcontractinguae" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-[#0B1F3A] hover:text-[#B8862B] transition-colors">
               <Icon name="instagram" size={18} /> Instagram
             </a>
           </div>
@@ -229,7 +229,7 @@ export default function ServicesPage() {
       {/* ================= JOURNEY ================= */}
       <section className="pb-20 md:pb-28">
         <div className="max-w-4xl mx-auto px-6 text-center mb-10">
-          <h2 className="font-serif text-3xl md:text-5xl font-light text-[#0B2D5B] mb-4">Our Building Journey</h2>
+          <h2 className="font-serif text-3xl md:text-5xl font-light text-[#0B1F3A] mb-4">Our Building Journey</h2>
           <p className="text-sm text-[#64748B] leading-relaxed">
             From the first drawing to the final handover, we bring your project to life through a seamless
             process that combines planning, precision and quality construction.
@@ -241,11 +241,11 @@ export default function ServicesPage() {
       {/* ================= PROJECT CTA ================= */}
       <section className="pb-24 md:pb-32 px-6">
         <div className="max-w-7xl mx-auto border-t border-[#CBD5E1] pt-16 md:pt-20 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
-          <h2 className="font-serif text-3xl md:text-5xl font-light text-[#0B2D5B]">Have a project in mind?</h2>
+          <h2 className="font-serif text-3xl md:text-5xl font-light text-[#0B1F3A]">Have a project in mind?</h2>
           <button
             type="button"
             onClick={() => setShowContact(true)}
-            className="self-start md:self-auto border border-[#0B2D5B] text-[#0B2D5B] hover:bg-[#0B2D5B] hover:text-white transition-colors text-xs uppercase tracking-[0.25em] px-10 py-4"
+            className="self-start md:self-auto border border-[#0B1F3A] text-[#0B1F3A] hover:bg-[#0B1F3A] hover:text-white transition-colors text-xs uppercase tracking-[0.25em] px-10 py-4"
           >
             Contact
           </button>

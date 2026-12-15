@@ -27,7 +27,7 @@ export default function ContactModal({ open, onClose }) {
         </button>
 
         <div className="mb-8 pr-12">
-          <div className="ornament text-[11px] tracking-[0.3em] uppercase text-[#2F5E9E] font-semibold mb-3">
+          <div className="ornament text-[11px] tracking-[0.3em] uppercase text-[#9A6F1E] font-semibold mb-3">
             Free Consultation
           </div>
           <h2 className="section-heading text-3xl md:text-4xl text-[#1E293B]">
@@ -40,14 +40,14 @@ export default function ContactModal({ open, onClose }) {
 
         <QuoteForm onSuccess={handleSuccess} onCancel={onClose} />
 
-        <div className="mt-8 pt-6 border-t border-[#8FB0DD]/20">
+        <div className="mt-8 pt-6 border-t border-[#E3C27A]/20">
           <div className="grid grid-cols-2 gap-4 text-sm text-[#1E293B]/70">
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#2F5E9E] font-semibold mb-1">Phone</span>+971 56 666 4982</p>
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#2F5E9E] font-semibold mb-1">Eng. Mohammed</span>+971 56 445 5669</p>
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#2F5E9E] font-semibold mb-1">Office Hours</span>Saturday – Thursday, 09:00 – 20:00</p>
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#2F5E9E] font-semibold mb-1">Email</span>info@joodbuildingcontracting.ae</p>
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#2F5E9E] font-semibold mb-1">Website</span>www.joodbuildingcontracting.ae</p>
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#2F5E9E] font-semibold mb-1">Response</span>Within 24 hours</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Phone</span>+971 56 666 4982</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Eng. Mohammed</span>+971 56 445 5669</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Office Hours</span>Saturday – Thursday, 09:00 – 20:00</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Email</span>info@joodbuildingcontracting.ae</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Website</span>www.joodbuildingcontracting.ae</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Response</span>Within 24 hours</p>
           </div>
         </div>
       </div>

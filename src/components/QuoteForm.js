@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 export const quoteInputClass =
-  'w-full px-4 py-3 rounded-xl bg-white border border-[#E2E8F0] focus:border-[#3E6FB5] focus:ring-2 focus:ring-[#3E6FB5]/20 transition-all duration-300 text-[#0B2D5B] placeholder-[#0B2D5B]/40 shadow-sm';
+  'w-full px-4 py-3 rounded-xl bg-white border border-[#E2E8F0] focus:border-[#B8862B] focus:ring-2 focus:ring-[#B8862B]/20 transition-all duration-300 text-[#0B1F3A] placeholder-[#0B1F3A]/40 shadow-sm';
 
 /**
  * Quote request form shared between the ContactModal and the Contact page.
@@ -26,27 +26,27 @@ export default function QuoteForm({ onSuccess, onCancel }) {
     <form onSubmit={handleSubmit} className="space-y-5">
           <div className="grid md:grid-cols-2 gap-5">
             <div>
-              <label className="block text-sm font-semibold text-[#0B2D5B] mb-2">First Name *</label>
+              <label className="block text-sm font-semibold text-[#0B1F3A] mb-2">First Name *</label>
               <input type="text" name="firstName" value={form.firstName} onChange={handleChange} required placeholder="Enter your first name" className={quoteInputClass} />
             </div>
             <div>
-              <label className="block text-sm font-semibold text-[#0B2D5B] mb-2">Last Name</label>
+              <label className="block text-sm font-semibold text-[#0B1F3A] mb-2">Last Name</label>
               <input type="text" name="lastName" value={form.lastName} onChange={handleChange} placeholder="Enter your last name" className={quoteInputClass} />
             </div>
           </div>
           <div className="grid md:grid-cols-2 gap-5">
             <div>
-              <label className="block text-sm font-semibold text-[#0B2D5B] mb-2">Email *</label>
+              <label className="block text-sm font-semibold text-[#0B1F3A] mb-2">Email *</label>
               <input type="email" name="email" value={form.email} onChange={handleChange} required placeholder="Enter your email" className={quoteInputClass} />
             </div>
             <div>
-              <label className="block text-sm font-semibold text-[#0B2D5B] mb-2">Phone Number *</label>
+              <label className="block text-sm font-semibold text-[#0B1F3A] mb-2">Phone Number *</label>
               <input type="tel" name="phone" value={form.phone} onChange={handleChange} required placeholder="+971..." className={quoteInputClass} />
             </div>
           </div>
           <div>
             <div>
-              <label className="block text-sm font-semibold text-[#0B2D5B] mb-2">Service Required</label>
+              <label className="block text-sm font-semibold text-[#0B1F3A] mb-2">Service Required</label>
               <select name="service" value={form.service} onChange={handleChange} className={quoteInputClass}>
                 <option value="">Select a service</option>
                 <option>Residential Construction</option>
@@ -57,7 +57,7 @@ export default function QuoteForm({ onSuccess, onCancel }) {
             </div>
           </div>
           <div>
-            <label className="block text-sm font-semibold text-[#0B2D5B] mb-2">Message</label>
+            <label className="block text-sm font-semibold text-[#0B1F3A] mb-2">Message</label>
             <textarea name="message" value={form.message} onChange={handleChange} rows="4" placeholder="Tell us about your project requirements..." className={quoteInputClass} />
           </div>
 

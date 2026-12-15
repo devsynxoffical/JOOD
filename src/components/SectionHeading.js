@@ -11,13 +11,13 @@ export default function SectionHeading({ kicker, title, subtitle, align = 'cente
       {kicker && (
         <h2
           className={`font-serif text-4xl md:text-6xl font-light leading-[1.08] tracking-tight mb-4 ${
-            light ? 'text-[#0B2D5B]' : 'text-white'
+            light ? 'text-[#0B1F3A]' : 'text-white'
           }`}
         >
           {kicker}
         </h2>
       )}
-      <h3 className="text-lg md:text-xl text-[#3E6FB5] font-medium tracking-wide mb-6">
+      <h3 className="text-lg md:text-xl text-[#B8862B] font-medium tracking-wide mb-6">
         {title}
       </h3>
       {subtitle && (

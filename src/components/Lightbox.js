@@ -20,10 +20,10 @@ function Arrow({ dir, onClick }) {
       }}
       aria-label={isPrev ? 'Previous photo' : 'Next photo'}
       className={`absolute top-1/2 -translate-y-1/2 z-20 ${isPrev ? 'left-2 md:-left-20' : 'right-2 md:-right-20'}
-        w-12 h-12 md:w-16 md:h-16 rounded-full bg-white text-[#0B2D5B] shadow-[0_8px_30px_rgba(0,0,0,0.45)]
+        w-12 h-12 md:w-16 md:h-16 rounded-full bg-white text-[#0B1F3A] shadow-[0_8px_30px_rgba(0,0,0,0.45)]
         flex items-center justify-center border-2 border-white
-        hover:bg-[#3E6FB5] hover:text-white hover:scale-110 transition-all duration-300
-        focus:outline-none focus-visible:ring-4 focus-visible:ring-[#A9C1E3]`}
+        hover:bg-[#B8862B] hover:text-white hover:scale-110 transition-all duration-300
+        focus:outline-none focus-visible:ring-4 focus-visible:ring-[#E3C27A]`}
     >
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         {isPrev ? <path d="M15 18l-6-6 6-6" /> : <path d="M9 18l6-6-6-6" />}
@@ -88,12 +88,12 @@ export default function Lightbox({ items, index, onIndex, onClose, footer }) {
           type="button"
           onClick={onClose}
           aria-label="Close"
-          className="absolute -top-3 -right-3 md:-top-5 md:-right-5 z-30 w-11 h-11 rounded-full bg-white text-[#0B2D5B] shadow-xl flex items-center justify-center hover:bg-[#3E6FB5] hover:text-white transition-colors"
+          className="absolute -top-3 -right-3 md:-top-5 md:-right-5 z-30 w-11 h-11 rounded-full bg-white text-[#0B1F3A] shadow-xl flex items-center justify-center hover:bg-[#B8862B] hover:text-white transition-colors"
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" /></svg>
         </button>
 
-        <div className="relative bg-[#0B2D5B] overflow-hidden rounded-2xl shadow-2xl">
+        <div className="relative bg-[#0B1F3A] overflow-hidden rounded-2xl shadow-2xl">
           <div className="relative bg-black flex items-center justify-center h-[55vh] md:h-[68vh]">
             <img key={item.src} src={item.src} alt={item.title} className="max-w-full max-h-full object-contain" />
             {count > 1 && (

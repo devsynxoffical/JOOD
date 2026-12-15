@@ -32,16 +32,15 @@ export default function Preloader({ onDone }) {
   if (gone) return null;
 
   return (
-    <div className={`preloader bg-[#F8FAFC] text-[#0B2D5B] ${done ? 'done' : ''}`}>
+    <div className={`preloader bg-[#F8FAFC] text-[#0B1F3A] ${done ? 'done' : ''}`}>
       <div className="loader-mark !w-auto !h-auto !bg-none !bg-transparent px-2">
-        <Logo showTagline className="h-24 w-auto text-[#0B2D5B]" />
+        <Logo className="h-40 w-auto" />
       </div>
-      <div className="loader-bar !bg-[#0B2D5B]/10 mt-8">
-        <span style={{ width: `${progress}%` }} className="!bg-gradient-to-r !from-[#CBD5E1] !to-[#3E6FB5]" />
+      <div className="loader-bar !bg-[#0B1F3A]/10 mt-8">
+        <span style={{ width: `${progress}%` }} className="!bg-gradient-to-r !from-[#CBD5E1] !to-[#B8862B]" />
       </div>
-      <div className="loader-brand font-serif text-[#0B2D5B] tracking-[0.2em] text-2xl mt-6">JOOD <span className="text-[#3E6FB5]">Building Contracting</span></div>
-      <div className="loader-text text-[#64748B] tracking-[0.4em] text-[10px] uppercase font-semibold mt-2">Built well, built on time</div>
-      <div className="mt-4 text-xs tracking-[0.3em] text-[#0B2D5B]/70 font-mono font-semibold">{progress}%</div>
+      <div className="loader-text text-[#64748B] tracking-[0.4em] text-[10px] uppercase font-semibold mt-6">Built well, built on time</div>
+      <div className="mt-4 text-xs tracking-[0.3em] text-[#0B1F3A]/70 font-mono font-semibold">{progress}%</div>
     </div>
   );
 }

@@ -23,18 +23,18 @@ export default function PortfolioPage() {
   const openPhoto = (src) => setLightbox(Math.max(0, photos.findIndex((ph) => ph.src === src)));
 
   return (
-    <div className="font-sans overflow-x-hidden bg-[#F8FAFC] text-[#0B2D5B]">
+    <div className="font-sans overflow-x-hidden bg-[#F8FAFC] text-[#0B1F3A]">
       <Navbar links={navLinks} onContactClick={() => setShowContact(true)} isDarkHero={true} />
 
       {/* ================= CUSTOM PORTFOLIO HERO ================= */}
-      <section className="min-h-[75vh] h-auto pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden flex items-center bg-[#06172F]">
+      <section className="min-h-[75vh] h-auto pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden flex items-center bg-[#050F1F]">
         {/* Background Image */}
         <img
           src="/images/jood/hero-projects.webp"
           alt="Jood Building Contracting Portfolio Hero Background"
           className="absolute inset-0 w-full h-full object-cover"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-[#071F40]/55" />
+        <div aria-hidden="true" className="absolute inset-0 bg-[#07162B]/55" />
 
         <div className="relative max-w-7xl mx-auto px-5 md:px-8 h-full flex flex-col items-center justify-center text-center w-full z-10 py-10">
           
@@ -63,7 +63,7 @@ export default function PortfolioPage() {
             >
               OUR WORK{' '}
               <span
-                className="text-[#A9C1E3] italic font-medium"
+                className="text-[#E3C27A] italic font-medium"
                 style={{ textShadow: '1px 1px 3px rgba(0, 0, 0, 0.8), 0 0 15px rgba(0, 0, 0, 0.5)' }}
               >
                 SPEAKS FOR ITSELF
@@ -80,7 +80,7 @@ export default function PortfolioPage() {
             <div className="entrance-fade-up d-6 flex justify-center">
               <button
                 onClick={() => document.getElementById('gallery')?.scrollIntoView({ behavior: 'smooth' })}
-                className="bg-[#3E6FB5] text-white hover:bg-white hover:text-[#0B2D5B] transition-colors text-xs uppercase tracking-[0.2em] px-10 py-4 font-bold shadow-md rounded-full border border-transparent"
+                className="bg-[#B8862B] text-white hover:bg-white hover:text-[#0B1F3A] transition-colors text-xs uppercase tracking-[0.2em] px-10 py-4 font-bold shadow-md rounded-full border border-transparent"
               >
                 <span>Visit Our Projects</span>
               </button>
@@ -95,7 +95,7 @@ export default function PortfolioPage() {
       {/* ================= GALLERY ================= */}
       <SectionFlip id="gallery">
         <section className="py-20 md:py-28 bg-[#F8FAFC] relative overflow-hidden">
-          <div className="absolute -top-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#3E6FB5]/10 blur-3xl pointer-events-none" />
+          <div className="absolute -top-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#B8862B]/10 blur-3xl pointer-events-none" />
           <div className="relative max-w-7xl mx-auto px-5 md:px-6">
             <SectionHeading
               kicker="Our Projects"
@@ -110,8 +110,8 @@ export default function PortfolioPage() {
                   onClick={() => setCategory(cat)}
                   className={`px-7 py-3 text-[10px] font-semibold uppercase tracking-[0.25em] rounded-full border transition-all duration-300 ${
                     category === cat
-                      ? 'bg-[#3E6FB5] text-white border-[#3E6FB5] shadow-sm'
-                      : 'bg-white text-[#0B2D5B]/70 border-[#0B2D5B]/20 hover:border-[#3E6FB5] hover:text-[#0B2D5B]'
+                      ? 'bg-[#B8862B] text-white border-[#B8862B] shadow-sm'
+                      : 'bg-white text-[#0B1F3A]/70 border-[#0B1F3A]/20 hover:border-[#B8862B] hover:text-[#0B1F3A]'
                   }`}
                 >
                   {cat}
@@ -123,10 +123,10 @@ export default function PortfolioPage() {
               {visibleProjects.map((project) => (
                   <div key={project.slug}>
                     <div className="flex items-end justify-between gap-4 border-b border-[#CBD5E1] pb-4 mb-6">
-                      <h3 className="font-serif text-2xl md:text-3xl font-semibold text-[#0B2D5B]">
+                      <h3 className="font-serif text-2xl md:text-3xl font-semibold text-[#0B1F3A]">
                         {project.title}
                       </h3>
-                      <span className="shrink-0 text-[10px] uppercase tracking-[0.25em] font-bold text-[#3E6FB5]">{project.category}</span>
+                      <span className="shrink-0 text-[10px] uppercase tracking-[0.25em] font-bold text-[#B8862B]">{project.category}</span>
                     </div>
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                       {project.images.map((src, i) => (
@@ -159,7 +159,7 @@ export default function PortfolioPage() {
                             preload="none"
                             poster={v.poster}
                             aria-label={`${project.title} video`}
-                            className="w-full h-64 md:h-72 rounded-2xl bg-[#06172F] object-contain shadow-md"
+                            className="w-full h-64 md:h-72 rounded-2xl bg-[#050F1F] object-contain shadow-md"
                           >
                             <source src={v.src} type="video/mp4" />
                           </video>
@@ -203,7 +203,7 @@ export default function PortfolioPage() {
               <h3 className="font-serif text-xl md:text-2xl text-white font-light tracking-tight">
                 {photo.title}
               </h3>
-              <span className="text-[10px] uppercase tracking-widest text-[#A9C1E3] font-semibold">{photo.category}</span>
+              <span className="text-[10px] uppercase tracking-widest text-[#E3C27A] font-semibold">{photo.category}</span>
             </div>
           )}
         />

@@ -35,9 +35,9 @@ function ProjectCard({ item, onClick, delay = 0 }) {
         />
 
         {/* Hover arrow */}
-        <div className="absolute top-4 right-4 w-8 h-8 bg-[#3E6FB5] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <div className="absolute top-4 right-4 w-8 h-8 bg-[#B8862B] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-            <path d="M2 10L10 2M10 2H4M10 2V8" stroke="#0B2D5B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+            <path d="M2 10L10 2M10 2H4M10 2V8" stroke="#0B1F3A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
         </div>
       </div>
@@ -63,11 +63,11 @@ export default function MasterySection({ onContactClick }) {
   };
 
   return (
-    <section className="py-24 md:py-32 bg-[#F8FAFC] text-[#0B2D5B] relative overflow-hidden">
+    <section className="py-24 md:py-32 bg-[#F8FAFC] text-[#0B1F3A] relative overflow-hidden">
       {/* Subtle background texture */}
       <div className="absolute inset-0 pointer-events-none opacity-[0.025]"
         style={{
-          backgroundImage: `repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(62, 111, 181,0.3) 60px, rgba(62, 111, 181,0.3) 61px)`,
+          backgroundImage: `repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(184, 134, 43,0.3) 60px, rgba(184, 134, 43,0.3) 61px)`,
         }}
       />
 
@@ -76,13 +76,13 @@ export default function MasterySection({ onContactClick }) {
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
           <div className="flex items-center justify-center gap-3 mb-5">
-            <span className="w-8 h-px bg-[#3E6FB5]/50" />
-            <span className="text-xs md:text-sm uppercase tracking-[0.45em] text-[#3E6FB5] font-bold">Our Projects</span>
-            <span className="w-8 h-px bg-[#3E6FB5]/50" />
+            <span className="w-8 h-px bg-[#B8862B]/50" />
+            <span className="text-xs md:text-sm uppercase tracking-[0.45em] text-[#B8862B] font-bold">Our Projects</span>
+            <span className="w-8 h-px bg-[#B8862B]/50" />
           </div>
-          <h2 className="font-serif text-4xl md:text-6xl text-[#0B2D5B] leading-[1.08] font-light tracking-tight mb-4">
+          <h2 className="font-serif text-4xl md:text-6xl text-[#0B1F3A] leading-[1.08] font-light tracking-tight mb-4">
             What We Build <br />
-            <span className="font-light italic text-[#3E6FB5]">Residential &amp; Commercial</span>
+            <span className="font-light italic text-[#B8862B]">Residential &amp; Commercial</span>
           </h2>
           <p className="text-sm md:text-base text-[#64748B] font-normal max-w-xl mx-auto tracking-wide leading-relaxed">
             A selection of our completed residential and commercial projects — villas, industrial sheds and labour camps in Ajman and Umm Al Quwain.
@@ -99,8 +99,8 @@ export default function MasterySection({ onContactClick }) {
                 onClick={() => setSelectedCat(cat)}
                 className={`px-5 py-2 text-[10px] font-semibold uppercase tracking-[0.25em] transition-all duration-300 rounded-full border ${
                   isActive
-                    ? 'bg-[#3E6FB5] text-white border-[#3E6FB5] shadow-sm'
-                    : 'bg-white text-[#0B2D5B]/70 border-[#0B2D5B]/20 hover:border-[#3E6FB5] hover:text-[#0B2D5B]'
+                    ? 'bg-[#B8862B] text-white border-[#B8862B] shadow-sm'
+                    : 'bg-white text-[#0B1F3A]/70 border-[#0B1F3A]/20 hover:border-[#B8862B] hover:text-[#0B1F3A]'
                 }`}
               >
                 {cat}
@@ -149,7 +149,7 @@ export default function MasterySection({ onContactClick }) {
           footer={(photo) => (
             <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
               <div>
-                <span className="text-[10px] uppercase tracking-widest text-[#A9C1E3] font-semibold">{photo.category}</span>
+                <span className="text-[10px] uppercase tracking-widest text-[#E3C27A] font-semibold">{photo.category}</span>
                 <h3 className="font-serif text-2xl text-white font-light mt-1 tracking-tight">
                   {photo.title}
                 </h3>

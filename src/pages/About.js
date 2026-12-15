@@ -27,18 +27,18 @@ export default function AboutPage() {
   const [showContact, setShowContact] = useState(false);
 
   return (
-    <div className="font-sans overflow-x-hidden bg-[#F8FAFC] text-[#0B2D5B]">
+    <div className="font-sans overflow-x-hidden bg-[#F8FAFC] text-[#0B1F3A]">
       <Navbar links={navLinks} onContactClick={() => setShowContact(true)} isDarkHero={true} />
 
       {/* ================= CUSTOM ABOUT HERO ================= */}
-      <section className="min-h-[70vh] h-auto pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden flex items-center bg-[#06172F]">
+      <section className="min-h-[70vh] h-auto pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden flex items-center bg-[#050F1F]">
         {/* Background Image */}
         <img
           src="/images/jood/hero-about.webp"
           alt="About Jood Building Contracting Hero Background"
           className="absolute inset-0 w-full h-full object-cover"
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-[#071F40]/45" />
+        <div aria-hidden="true" className="absolute inset-0 bg-[#07162B]/45" />
 
         <div className="relative max-w-7xl mx-auto px-5 md:px-8 h-full flex flex-col items-center justify-center text-center w-full z-10 py-10">
           
@@ -51,14 +51,14 @@ export default function AboutPage() {
             }}
           >
             <div className="entrance-fade-up d-2 flex items-center justify-center gap-3 mb-6">
-              <span className="w-8 h-px bg-[#3E6FB5]" style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.5)' }} />
+              <span className="w-8 h-px bg-[#B8862B]" style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.5)' }} />
               <span
-                className="text-[11px] md:text-xs tracking-[0.4em] uppercase text-[#A9C1E3] font-bold"
+                className="text-[11px] md:text-xs tracking-[0.4em] uppercase text-[#E3C27A] font-bold"
                 style={{ textShadow: '1px 1px 3px rgba(0, 0, 0, 0.9), 0 0 8px rgba(0, 0, 0, 0.6)' }}
               >
                 Who We Are
               </span>
-              <span className="w-8 h-px bg-[#3E6FB5]" style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.5)' }} />
+              <span className="w-8 h-px bg-[#B8862B]" style={{ boxShadow: '0 1px 2px rgba(0,0,0,0.5)' }} />
             </div>
 
             <h1
@@ -67,7 +67,7 @@ export default function AboutPage() {
             >
               Building Trust,<br/>
               <span
-                className="block md:whitespace-nowrap text-[#A9C1E3] italic font-medium mt-2"
+                className="block md:whitespace-nowrap text-[#E3C27A] italic font-medium mt-2"
                 style={{ textShadow: '1px 1px 3px rgba(0, 0, 0, 0.8), 0 0 15px rgba(0, 0, 0, 0.5)' }}
               >
                 Delivering Excellence.
@@ -80,27 +80,27 @@ export default function AboutPage() {
             >
               A building contractor for residential and commercial projects across the UAE, with one accountable team from first drawing to final handover.
             </p>
-            <span className="block w-24 h-[3px] bg-[#3E6FB5] rounded-full mb-10" aria-hidden="true" />
+            <span className="block w-24 h-[3px] bg-[#B8862B] rounded-full mb-10" aria-hidden="true" />
 
             <div className="entrance-fade-up d-5 flex flex-wrap justify-center gap-3 mb-10">
               {["Residential", "Commercial", "UAE-Wide"].map((f) => (
                 <span
                   key={f}
-                  className="rounded-full px-5 py-2 text-xs text-white tracking-wider uppercase font-semibold flex items-center gap-2 border border-[#3E6FB5]/50 bg-black/40 backdrop-blur-md shadow-md"
+                  className="rounded-full px-5 py-2 text-xs text-white tracking-wider uppercase font-semibold flex items-center gap-2 border border-[#B8862B]/50 bg-black/40 backdrop-blur-md shadow-md"
                 >
-                  <Icon name="check" size={13} strokeWidth={3} className="text-[#A9C1E3]" />
+                  <Icon name="check" size={13} strokeWidth={3} className="text-[#E3C27A]" />
                   {f}
                 </span>
               ))}
             </div>
 
             <div className="entrance-fade-up d-6 flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setShowContact(true)} className="bg-[#3E6FB5] text-white hover:bg-white hover:text-[#0B2D5B] transition-colors text-xs uppercase tracking-[0.2em] px-8 py-4 font-bold shadow-md rounded-full border border-transparent">
+              <button onClick={() => setShowContact(true)} className="bg-[#B8862B] text-white hover:bg-white hover:text-[#0B1F3A] transition-colors text-xs uppercase tracking-[0.2em] px-8 py-4 font-bold shadow-md rounded-full border border-transparent">
                 <span>Work With Us</span>
               </button>
               <button
                 onClick={() => document.getElementById('story')?.scrollIntoView({ behavior: 'smooth' })}
-                className="border border-white/40 text-white hover:border-[#3E6FB5] hover:bg-[#3E6FB5] transition-colors text-xs uppercase tracking-[0.2em] px-8 py-4 font-bold rounded-full backdrop-blur-sm bg-white/10 shadow-md"
+                className="border border-white/40 text-white hover:border-[#B8862B] hover:bg-[#B8862B] transition-colors text-xs uppercase tracking-[0.2em] px-8 py-4 font-bold rounded-full backdrop-blur-sm bg-white/10 shadow-md"
               >
                 <span>Our Story</span>
               </button>
@@ -115,22 +115,22 @@ export default function AboutPage() {
       {/* ================= STORY ================= */}
       <SectionFlip id="story">
         <section className="py-20 md:py-28 bg-[#F8FAFC] relative overflow-hidden">
-          <div className="absolute -top-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#3E6FB5]/10 blur-3xl pointer-events-none" />
+          <div className="absolute -top-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#B8862B]/10 blur-3xl pointer-events-none" />
           <div className="relative max-w-7xl mx-auto px-5 md:px-6">
             <div className="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
               <Reveal direction="left">
                 <div className="relative">
-                  <div className="absolute -top-6 -left-6 w-40 h-40 rounded-2xl bg-[#3E6FB5]/20 -z-10" />
-                  <div className="absolute -bottom-8 -right-6 w-52 h-52 rounded-2xl border-2 border-[#3E6FB5]/40 -z-10" />
-                  <div className="img-zoom rounded-3xl shadow-xl overflow-hidden border border-[#3E6FB5]/30">
+                  <div className="absolute -top-6 -left-6 w-40 h-40 rounded-2xl bg-[#B8862B]/20 -z-10" />
+                  <div className="absolute -bottom-8 -right-6 w-52 h-52 rounded-2xl border-2 border-[#B8862B]/40 -z-10" />
+                  <div className="img-zoom rounded-3xl shadow-xl overflow-hidden border border-[#B8862B]/30">
                     <SmartImage
                       src="/images/projects/residential-villa-community/02.webp"
                       alt="Jood Building Contracting engineers on site"
                       className="w-full h-[420px] md:h-[520px] object-cover"
                     />
                   </div>
-                  <div className="absolute -bottom-8 left-6 bg-white text-[#0B2D5B] rounded-2xl px-6 py-4 shadow-xl flex items-center gap-4 border border-[#3E6FB5]/40">
-                    <div className="text-3xl font-bold text-[#3E6FB5] font-serif">
+                  <div className="absolute -bottom-8 left-6 bg-white text-[#0B1F3A] rounded-2xl px-6 py-4 shadow-xl flex items-center gap-4 border border-[#B8862B]/40">
+                    <div className="text-3xl font-bold text-[#B8862B] font-serif">
                       <Counter end={15} suffix="+" />
                     </div>
                     <div className="text-xs leading-tight tracking-wide font-medium uppercase text-[#64748B]">
@@ -141,10 +141,10 @@ export default function AboutPage() {
               </Reveal>
 
               <Reveal direction="right">
-                <span className="ornament text-[11px] tracking-[0.35em] uppercase text-[#3E6FB5] font-bold mb-4 inline-flex">
+                <span className="ornament text-[11px] tracking-[0.35em] uppercase text-[#B8862B] font-bold mb-4 inline-flex">
                   Our Story
                 </span>
-                <h2 className="font-serif text-3xl md:text-5xl text-[#0B2D5B] leading-tight mb-6 font-light">
+                <h2 className="font-serif text-3xl md:text-5xl text-[#0B1F3A] leading-tight mb-6 font-light">
                   Trusted for Residential<br />and Commercial Construction
                 </h2>
                 <p className="text-base md:text-lg text-[#64748B] font-normal leading-relaxed mb-6">
@@ -160,12 +160,12 @@ export default function AboutPage() {
                 <div className="grid sm:grid-cols-2 gap-4 mb-9">
                   {aboutHighlights.map((f, i) => (
                     <Reveal key={f.title} delay={i * 100}>
-                      <div className="flex items-start gap-4 p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#3E6FB5] transition-all duration-300 shadow-sm hover:shadow-md group">
+                      <div className="flex items-start gap-4 p-5 rounded-2xl bg-white border border-[#E2E8F0] hover:border-[#B8862B] transition-all duration-300 shadow-sm hover:shadow-md group">
                         <span className="w-11 h-11 shrink-0 rounded-xl bg-gold-gradient flex items-center justify-center text-white group-hover:rotate-6 group-hover:scale-110 transition-all duration-500 shadow-md">
                           <Icon name={f.icon} size={20} strokeWidth={2.2} />
                         </span>
                         <div>
-                          <div className="font-semibold text-[#0B2D5B]">{f.title}</div>
+                          <div className="font-semibold text-[#0B1F3A]">{f.title}</div>
                           <div className="text-sm text-[#64748B] font-normal">{f.desc}</div>
                         </div>
                       </div>
@@ -193,7 +193,7 @@ export default function AboutPage() {
       {/* ================= VALUES / WHY CHOOSE US ================= */}
       <SectionFlip id="values">
         <section className="py-20 md:py-28 bg-[#E2E8F0] relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-[24rem] h-[24rem] rounded-full bg-[#3E6FB5]/10 blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-[24rem] h-[24rem] rounded-full bg-[#B8862B]/10 blur-3xl pointer-events-none" />
 
           <div className="relative max-w-7xl mx-auto px-5 md:px-6">
             <SectionHeading
@@ -205,13 +205,13 @@ export default function AboutPage() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
               {whyChooseUs.map((item, i) => (
                 <Reveal key={item.title} delay={i * 120}>
-                  <TiltCard className="group relative h-full rounded-2xl bg-white p-7 border border-[#E2E8F0] hover:border-[#3E6FB5] transition-all duration-300 card-lift shadow-sm">
+                  <TiltCard className="group relative h-full rounded-2xl bg-white p-7 border border-[#E2E8F0] hover:border-[#B8862B] transition-all duration-300 card-lift shadow-sm">
                     <div className="w-12 h-12 mb-5 rounded-2xl bg-gold-gradient flex items-center justify-center text-white shadow-md group-hover:rotate-6 group-hover:scale-110 transition-all duration-500">
                       <Icon name={item.icon} size={22} strokeWidth={2.2} />
                     </div>
-                    <div className="text-lg font-semibold text-[#0B2D5B] mb-2">{item.title}</div>
+                    <div className="text-lg font-semibold text-[#0B1F3A] mb-2">{item.title}</div>
                     <div className="text-sm text-[#64748B] font-normal leading-relaxed">{item.desc}</div>
-                    <div className="mt-5 h-1 w-8 bg-[#3E6FB5] rounded-full transition-all duration-500 group-hover:w-full" />
+                    <div className="mt-5 h-1 w-8 bg-[#B8862B] rounded-full transition-all duration-500 group-hover:w-full" />
                   </TiltCard>
                 </Reveal>
               ))}

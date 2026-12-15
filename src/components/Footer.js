@@ -27,19 +27,21 @@ const socials = [
 
 export default function Footer({ onContactClick }) {
   const contactBtnClass =
-    'self-start lg:self-auto border border-white text-white hover:bg-white hover:text-[#0B2D5B] transition-colors text-sm uppercase tracking-[0.25em] px-10 py-4';
+    'self-start lg:self-auto border border-white text-white hover:bg-white hover:text-[#0B1F3A] transition-colors text-sm uppercase tracking-[0.25em] px-10 py-4';
 
   return (
-    <footer className="bg-[#0B2D5B] text-white">
+    <footer className="bg-[#0B1F3A] text-white">
       <div className="max-w-7xl mx-auto px-5 md:px-8 pt-20 pb-10">
         {/* Top: inquiry + contact */}
         <div className="grid lg:grid-cols-2 gap-10 pb-14 border-b border-white/15">
           <div>
-            <Logo showTagline className="h-24 w-auto text-white mb-10" />
+            <div className="inline-block bg-white rounded-2xl p-3 mb-10 shadow-lg">
+              <Logo className="h-28 md:h-32 w-auto" />
+            </div>
             <p className="text-white/60 text-base mb-2">For project inquiries, please contact us at</p>
             <a
               href="mailto:info@joodbuildingcontracting.ae"
-              className="font-serif text-xl sm:text-2xl lg:text-[32px] font-light text-white hover:text-[#A9C1E3] transition-colors break-words lg:whitespace-nowrap"
+              className="font-serif text-xl sm:text-2xl lg:text-[32px] font-light text-white hover:text-[#E3C27A] transition-colors break-words lg:whitespace-nowrap"
             >
               info@joodbuildingcontracting.ae
             </a>
