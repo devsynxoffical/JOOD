@@ -16,7 +16,7 @@ export default function LogoMarquee({ logos = [], className = '' }) {
               alt={logo.name}
               title={logo.name}
               loading="lazy"
-              className={`${logo.tall ? 'h-[72px] md:h-[104px]' : 'h-14 md:h-20'} w-auto object-contain`}
+              className={`${logo.tall ? 'h-[72px] md:h-[104px]' : logo.short ? 'h-9 md:h-12' : 'h-14 md:h-20'} w-auto object-contain`}
             />
           </div>
         ))}
