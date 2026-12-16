@@ -104,7 +104,7 @@ export default function Navbar({ links = [], onContactClick, isDarkHero = false 
           {/* Logo */}
           <div className="flex-1">
             <Link to="/" className="group inline-flex items-center" aria-label="Jood Building Contracting — Home">
-              <Logo className={`w-auto transition-all duration-500 ${solid ? 'h-16 md:h-[72px]' : 'h-[72px] md:h-[92px]'}`} />
+              <Logo className={`w-auto transition-all duration-500 ${solid ? 'h-20 md:h-[100px]' : 'h-24 md:h-[124px]'}`} />
             </Link>
           </div>
 

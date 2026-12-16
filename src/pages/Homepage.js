@@ -53,7 +53,7 @@ export default function HomePage() {
         {/* Centered content */}
         <div className="relative z-10 flex flex-col items-center text-center px-6 pt-28 pb-16 max-w-[980px]">
           <h1
-            className="font-serif text-[#0B1F3A] font-light leading-[1.05] tracking-tight mb-4"
+            className="font-serif text-[#0B1F3A] font-extrabold leading-[1.05] tracking-tight mb-4"
             style={{ fontSize: 'clamp(40px, 6.5vw, 92px)' }}
           >
             Jood Building Contracting

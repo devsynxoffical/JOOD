@@ -45,10 +45,10 @@ export default function Footer({ onContactClick }) {
             </a>
             <div className="mt-3 flex flex-col sm:flex-row sm:flex-wrap gap-x-8 gap-y-2">
               <a href="tel:+971566664982" className="text-white/80 hover:text-white text-lg tracking-wide">
-                <span dir="ltr">+971 56 666 4982</span>
+                <span className="text-white/55 text-base">Eng. Abdallah Hasan:</span> <span dir="ltr">+971 56 666 4982</span>
               </a>
-              <a href="tel:+971564455669" className="text-white/80 hover:text-white text-lg tracking-wide">
-                <span className="text-white/55 text-base">Eng. Mohammed:</span> <span dir="ltr">+971 56 445 5669</span>
+              <a href="tel:+971564455996" className="text-white/80 hover:text-white text-lg tracking-wide">
+                <span className="text-white/55 text-base">Eng. Muhammad Hasan:</span> <span dir="ltr">+971 56 445 5996</span>
               </a>
             </div>
             <p className="mt-3 text-white/60 text-base">
@@ -119,7 +119,7 @@ export default function Footer({ onContactClick }) {
 
           <div>
             <h4 className="text-sm tracking-[0.3em] uppercase text-white/50 font-semibold mb-6">Location</h4>
-            <p className="text-white/85 text-base leading-relaxed">United Arab Emirates</p>
+            <p className="text-white/85 text-base leading-relaxed">Ajman / Umm Al Quwain</p>
             <p className="text-white/60 text-base mt-4">Serving clients across the UAE</p>
           </div>
         </div>

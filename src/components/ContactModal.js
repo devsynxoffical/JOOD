@@ -42,8 +42,8 @@ export default function ContactModal({ open, onClose }) {
 
         <div className="mt-8 pt-6 border-t border-[#E3C27A]/20">
           <div className="grid grid-cols-2 gap-4 text-sm text-[#1E293B]/70">
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Phone</span>+971 56 666 4982</p>
-            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Eng. Mohammed</span>+971 56 445 5669</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Eng. Abdallah Hasan</span>+971 56 666 4982</p>
+            <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Eng. Muhammad Hasan</span>+971 56 445 5996</p>
             <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Office Hours</span>Saturday – Thursday, 09:00 – 20:00</p>
             <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Email</span>info@joodbuildingcontracting.ae</p>
             <p><span className="block text-[10px] uppercase tracking-widest text-[#9A6F1E] font-semibold mb-1">Website</span>www.joodbuildingcontracting.ae</p>

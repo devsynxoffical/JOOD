@@ -15,8 +15,8 @@ import SectionFlip from '../components/SectionFlip';
 import { navLinks, contactInfo } from '../data/content';
 
 const contactChannels = [
-  { icon: 'phone', title: 'Call Us', desc: contactInfo.phone, href: `tel:${contactInfo.phoneRaw}` },
-  { icon: 'phone', title: 'Eng. Mohammed', desc: contactInfo.phone2, href: `tel:${contactInfo.phone2Raw}` },
+  { icon: 'phone', title: 'Eng. Abdallah Hasan', desc: contactInfo.phone, href: `tel:${contactInfo.phoneRaw}` },
+  { icon: 'phone', title: 'Eng. Muhammad Hasan', desc: contactInfo.phone2, href: `tel:${contactInfo.phone2Raw}` },
   { icon: 'whatsapp', title: 'WhatsApp', desc: '+971 56 666 4982', href: `https://wa.me/${contactInfo.whatsappRaw}` },
   { icon: 'mail', title: 'Email Us', desc: contactInfo.email, href: `mailto:${contactInfo.email}` },
   { icon: 'globe', title: 'Website', desc: contactInfo.website, href: null },
@@ -98,7 +98,7 @@ export default function ContactPage() {
                     <Icon name="phone" size={16} />
                   </div>
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.2em] text-[#0B1F3A]/50 mb-1 font-semibold">Phone</p>
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-[#0B1F3A]/50 mb-1 font-semibold">Eng. Abdallah Hasan</p>
                     <p className="text-sm font-semibold text-[#0B1F3A] group-hover/item:text-[#B8862B] transition-colors">{contactInfo.phone}</p>
                   </div>
                 </a>
@@ -108,7 +108,7 @@ export default function ContactPage() {
                     <Icon name="phone" size={16} />
                   </div>
                   <div>
-                    <p className="text-[10px] uppercase tracking-[0.2em] text-[#0B1F3A]/50 mb-1 font-semibold">Eng. Mohammed</p>
+                    <p className="text-[10px] uppercase tracking-[0.2em] text-[#0B1F3A]/50 mb-1 font-semibold">Eng. Muhammad Hasan</p>
                     <p className="text-sm font-semibold text-[#0B1F3A] group-hover/item:text-[#B8862B] transition-colors">{contactInfo.phone2}</p>
                   </div>
                 </a>

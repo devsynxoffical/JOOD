@@ -12,24 +12,6 @@ import { navLinks } from '../data/content';
 const J = '/images/jood/';
 
 /* ---------- Building services pillars ---------- */
-function PlanIcon() {
-  return (
-    <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="8" y="8" width="48" height="48" rx="3" />
-      <path d="M8 26h22v30M30 40h26M42 8v18M42 26h14" />
-      <circle cx="19" cy="17" r="3" />
-    </svg>
-  );
-}
-function BlueprintIcon() {
-  return (
-    <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M10 54V22l22-14 22 14v32z" />
-      <path d="M10 54h44M24 54V36h16v18M32 8v6" />
-      <path d="M4 58l8-8M60 58l-8-8" />
-    </svg>
-  );
-}
 function CraneIcon() {
   return (
     <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -42,16 +24,6 @@ function CraneIcon() {
 }
 
 const pillars = [
-  {
-    icon: <PlanIcon />,
-    title: 'Planning Tailored to Your Project',
-    desc: 'Every project begins with a clear brief. We sit with you to understand your goals, budget, plot and timeline — whether it is a private villa, an industrial shed, a labour camp or another commercial building — and turn them into a practical plan that is ready to build.',
-  },
-  {
-    icon: <BlueprintIcon />,
-    title: 'Engineering, Drawings & Approvals',
-    desc: 'Our architects and engineers prepare detailed architectural, structural and MEP drawings, and we manage the authority approvals and NOCs for you. The result is a building plan that balances appearance, function, cost and long-term durability.',
-  },
   {
     icon: <CraneIcon />,
     title: 'Construction & Turnkey Delivery',
@@ -181,17 +153,15 @@ export default function ServicesPage() {
       <section className="pt-10 md:pt-14 pb-20 md:pb-28">
         <div className="max-w-7xl mx-auto px-5 md:px-8">
           <h2 className="font-serif text-3xl md:text-5xl font-bold text-[#0B1F3A] text-center mb-12">Construction Services</h2>
-          <div className="grid md:grid-cols-3">
-            {pillars.map((p, i) => (
-              <Reveal key={p.title} delay={i * 120}>
-                <div className={`h-full px-0 md:px-8 py-8 md:py-0 ${i > 0 ? 'border-t md:border-t-0 md:border-l border-[#CBD5E1]' : ''} ${i === 0 ? 'md:pl-0' : ''}`}>
-                  <div className="text-[#B8862B] mb-7">{p.icon}</div>
-                  <h3 className="font-serif text-xl md:text-2xl font-bold text-[#0B1F3A] leading-snug mb-5">{p.title}</h3>
-                  <p className="text-sm text-[#64748B] leading-relaxed">{p.desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
+          {pillars.map((p) => (
+            <Reveal key={p.title}>
+              <div className="max-w-3xl mx-auto text-center">
+                <div className="text-[#B8862B] mb-7 flex justify-center">{p.icon}</div>
+                <h3 className="font-serif text-2xl md:text-3xl font-bold text-[#0B1F3A] leading-snug mb-5">{p.title}</h3>
+                <p className="text-base md:text-lg text-[#64748B] leading-relaxed">{p.desc}</p>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </section>
 
